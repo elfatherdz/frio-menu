@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21140d">
+  <meta name="description" content="View the latest FRIO cafe menu.">
+  <title>FRIO Menu</title>
+  <style>
+    :root { color-scheme: dark; font-family: Georgia, "Times New Roman", serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #21140d; color: #f8ead3; }
+    main { width: min(100%, 980px); margin: 0 auto; padding: 28px 18px 42px; text-align: center; }
+    h1 { margin: 0 0 7px; color: #eac486; font-size: clamp(1.7rem, 5vw, 2.5rem); letter-spacing: .08em; }
+    p { margin: 0 auto 18px; font: 16px/1.5 Arial, sans-serif; color: #e7d5bd; }
+    .view { display: inline-block; margin: 0 0 18px; padding: 11px 18px; border: 1px solid #d9ae69; border-radius: 999px; color: #fff4e2; text-decoration: none; font: 600 15px Arial, sans-serif; }
+    .view:focus-visible { outline: 3px solid #fff4e2; outline-offset: 3px; }
+    .menu { display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 8px; box-shadow: 0 14px 40px #0008; }
+    footer { padding-top: 18px; color: #d9ae69; font: 14px Arial, sans-serif; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FRIO MENU</h1>
+    <p>Tap the menu to open it full-size, then pinch to zoom.</p>
+    <a class="view" href="menu.jpg" target="_blank" rel="noopener">Open full-size menu</a>
+    <a href="menu.jpg" target="_blank" rel="noopener" aria-label="Open the full-size FRIO menu">
+      <img class="menu" src="menu.jpg" alt="FRIO cafe menu with waffles, milkshakes, crêpes, desserts, cold drinks, smoothies and hot drinks with prices">
+    </a>
+    <footer>Love people • Love coffee</footer>
+  </main>
+</body>
+</html>
